@@ -7,17 +7,19 @@
 <p align="center"><strong>English</strong> | <a href="./README.zh-CN.md">中文</a></p>
 
 <p align="center">
-  <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/tag/v0.9.0-beta.6.1">Download</a> ·
+  <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/tag/v0.9.0-beta.7">Download</a> ·
   <a href="#download-and-installation">Installation</a> ·
   <a href="#features">Features</a> ·
   <a href="#whats-new">What's new</a> ·
-  <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/download/v0.9.0-beta.6.1/CyclopsRestored-Source.zip">Source</a> ·
+  <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/download/v0.9.0-beta.7/CyclopsRestored-Source.zip">Source</a> ·
   <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/issues">Feedback</a>
 </p>
 
 ## Features
 
-- **Restored equipment:** the Stasis Rifle uses the original model, animations, charge effects and sounds, with native inventory, battery and crafting support. A matching test rifle destroys a full-health Cyclops in two effective hits.
+- **Autonomous cruise** lets you choose a base beacon and find a berth in nearby open water. You can leave the helm, open a locker, use the chassis terminal or swim outside while the ship follows its route.
+- **Shared storage** makes five built-in lockers and ordinary lockers placed on board available to crafting, building and remote material pickup under the game's usual rules. Battery slots, upgrade slots and vehicle cargo remain separate.
+- **Equipment** includes a Stasis Rifle with charge-dependent freeze and recovery times. Claim the four-mode test rifle in Survival or Creative with `cyclops_testgun` in the F10 console. Its modes are stasis, damage, summoning and teleportation.
 - **Piloting and exploration:** speed settings, engine efficiency upgrades, interior and exterior lights, external cameras, sonar, shields and decoys.
 - **Interior building:** place native game facilities inside the ship and connect them to its power network. Supports onboard generators and Tadpole docking, charging and repairs.
 - **Storage and upgrades:** keeps the original locker layout. The three storage compression tiers allow stacks of **32 / 64 / 128** matching items. Middle-click to choose how many items to take. Tools and batteries with individual data remain separate.
@@ -30,11 +32,11 @@ A cargo sphere makes one unpack attempt when placed in an intact Cyclops locker.
 
 ## Download and installation
 
-**For Subnautica 2 on Windows Steam, game build `0.1.2.3-131439`.** The matching loader is UE4SS `v3.0.1 Beta #0` (`1ba38db4`, package `3.0.1-1176-g1ba38db4`). This mod is for the sequel, not the first Subnautica or Below Zero.
+**For Subnautica 2 on Windows Steam, game build `0.2.0.2-142521` (Tar Trek Hotfix 2, Steam 27219222).** The matching loader is UE4SS `v3.0.1 Beta #0` (`1ba38db4`, package `3.0.1-1176-g1ba38db4`). This mod is for the sequel, not the first Subnautica or Below Zero.
 
 To play, download **`CyclopsRestored-Win64.zip`**. `CyclopsRestored-Source.zip` contains development source, not an installable mod. These filenames will stay the same across updates; the actual build is recorded in `VERSION.txt` inside the archive.
 
-1. Fully exit the game.
+1. Exit the game and back up your save. Use the matching backup if you roll back.
 2. Install the matching UE4SS build. Place its `dwmapi.dll` and `ue4ss` folder in `Subnautica2/Binaries/Win64/`, beside `Subnautica2-Win64-Shipping.exe`. Skip this step if that version is already installed. [UE4SS downloads](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/UE4SS_v3.0.1-1176-g1ba38db4.zip) · [Installation guide](https://docs.ue4ss.com/dev/installation-guide.html)
 3. Extract the Win64 archive and **merge its `Subnautica2` folder into the game root**. In Steam, choose **Manage → Browse local files** to find that folder.
 4. Start the game. For co-op, the host and every joining player need the same complete mod package.
@@ -50,7 +52,7 @@ Game root/
    └─ Binaries/Win64/ue4ss/Mods/CyclopsRestored/
       ├─ enabled.txt
       ├─ Scripts/
-      └─ native/CyclopsFinitePower.dll
+      └─ native/  (CyclopsFinitePower.dll, CyclopsConsolePaste.dll)
 ```
 
 **Updating an older version:** exit the game, move the two `CyclopsRestored` folders shown above outside the game directory, then install the new files. This keeps old scripts from being mixed with the update. Keep your saves, UE4SS and other mods.
@@ -63,11 +65,15 @@ The interface follows the game language, with 11 languages including Chinese, En
 
 ## What's new
 
-The Stasis Rifle’s barrel keeps turning as the charge reaches full strength. After a shot it spins down into the idle pose. Both rifles now use all six original mechanical clips, including the separate battery reload. The animation follows the host’s game clock, so a crewmate joining during a charge or cooldown can see the current pose.
+**v0.9.0-beta.7** is a prerelease of internal build `0.9.0-beta.131-tar-trek-test`. The host and all guests need the same build.
 
-The Stasis Rifle still freezes creatures. The matching test rifle takes half of a Cyclops’s maximum health with each effective hit, even with its shield active.
+1. Use the Habitat Builder to place a Cruise Beacon on the indoor floor of a fixed base. It costs one titanium and one quartz. Put away the builder and left-click the beacon to name it.
+2. Start the engine and press Cruise below the fastest gear. The top camera shows only eligible beacon icons. Left-click an icon to depart, scroll through overlapping icons or right-click to cancel selection.
+3. Press Cruise again at the helm or deliberately steer to take over. Opening panels, swimming and changing pilots leave the route intact. The ship waits and retries if it lacks power, the bay is busy or the path is unavailable. Arrival, loss of the beacon or ship, and world unload end the voyage. Loading a save does not restart cruise.
 
-Locker nameplates and the appearance editor can occasionally display incorrectly. The reported cabin crash and a full two-player playthrough still need confirmation in the game.
+Co-op material requests, reconnects and wreck recovery have additional checks for repeated deliveries. If a transfer is unconfirmed, check both inventories before retrying. Recovery can hold items from older saves until their delivery status is clear.
+
+Offline regression tests passed. Long-distance unattended travel, frame rates and full co-op sessions still need in-game testing. Locker names and custom paint previews can occasionally display incorrectly.
 
 ## Source and feedback
 
