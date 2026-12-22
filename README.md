@@ -19,7 +19,7 @@
 
 - **Autonomous cruise** lets you choose a base beacon and find a berth in nearby open water. You can leave the helm, open a locker, use the chassis terminal or swim outside while the ship follows its route.
 - **Shared storage** makes five built-in lockers and ordinary lockers placed on board available to crafting, building and remote material pickup under the game's usual rules. Battery slots, upgrade slots and vehicle cargo remain separate.
-- **Equipment** includes a Stasis Rifle with charge-dependent freeze and recovery times. Claim the four-mode test rifle in Survival or Creative with `cyclops_testgun` in the F10 console. Its modes are stasis, damage, summoning and teleportation.
+- **Equipment** includes a Stasis Rifle with a 6–30 second field based on charge and no immunity by default. Claim the four-mode test rifle in Survival or Creative with `cyclops_testgun` in the F10 console. Its modes are stasis, damage, summoning and teleportation.
 - **Piloting and exploration:** speed settings, engine efficiency upgrades, interior and exterior lights, external cameras, sonar, shields and decoys.
 - **Interior building:** place native game facilities inside the ship and connect them to its power network. Supports onboard generators and Tadpole docking, charging and repairs.
 - **Storage and upgrades:** keeps the original locker layout. The three storage compression tiers allow stacks of **32 / 64 / 128** matching items. Middle-click to choose how many items to take. Tools and batteries with individual data remain separate.
@@ -65,7 +65,9 @@ The interface follows the game language, with 11 languages including Chinese, En
 
 ## What's new
 
-**v0.9.0-beta.7** is a prerelease of internal build `0.9.0-beta.131-tar-trek-test`. The host and all guests need the same build.
+**v0.9.0-beta.7** is a prerelease of internal build `0.9.0-beta.132-tar-trek-test`. The host and all guests need the same build.
+
+Stasis resistance is off by default. The standard rifle and blue test mode hold targets for the remaining field lifetime. You can freeze them again immediately after release. In F10, the host can enter `cyclops_stasis_nerf on` to enable tiered limits and immunity or `cyclops_stasis_nerf off` to turn them off. Use `cyclops_stasis_nerf status` to check. The setting resets when the world reloads.
 
 1. Use the Habitat Builder to place a Cruise Beacon on the indoor floor of a fixed base. It costs one titanium and one quartz. Put away the builder and left-click the beacon to name it.
 2. Start the engine and press Cruise below the fastest gear. The top camera shows only eligible beacon icons. Left-click an icon to depart, scroll through overlapping icons or right-click to cancel selection.
