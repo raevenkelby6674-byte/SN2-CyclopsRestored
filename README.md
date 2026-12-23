@@ -10,10 +10,14 @@
   <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/tag/v0.9.0-beta.7">Download</a> ·
   <a href="#download-and-installation">Installation</a> ·
   <a href="#features">Features</a> ·
+  <a href="./COMMANDS.md">F10 commands</a> ·
+  <a href="./COMMANDS.md#cyclops-damage">Damage tables</a> ·
   <a href="#whats-new">What's new</a> ·
   <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/download/v0.9.0-beta.7/CyclopsRestored-Source.zip">Source</a> ·
   <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/issues">Feedback</a>
 </p>
+
+**[F10 command guide](./COMMANDS.md)** covers the test rifle, spawns, time and three combat settings. [Cyclops damage and shield costs](./COMMANDS.md#cyclops-damage) compares hits survived by a 3,000 HP hull with challenge combat off and on.
 
 ## Features
 

@@ -10,10 +10,14 @@
   <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/tag/v0.9.0-beta.7">下载</a> ·
   <a href="#下载与安装">安装</a> ·
   <a href="#能做什么">功能</a> ·
+  <a href="./COMMANDS.zh-CN.md">F10 指令</a> ·
+  <a href="./COMMANDS.zh-CN.md#独眼号承伤">伤害计算</a> ·
   <a href="#这次更新">更新内容</a> ·
   <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/releases/download/v0.9.0-beta.7/CyclopsRestored-Source.zip">源码</a> ·
   <a href="https://github.com/raevenkelby6674-byte/SN2-CyclopsRestored/issues">反馈</a>
 </p>
+
+**[F10 指令速查](./COMMANDS.zh-CN.md)** 涵盖测试枪、召唤、昼夜和三个战斗开关。[独眼号承伤与护盾耗电](./COMMANDS.zh-CN.md#独眼号承伤)列出 3,000 HP 船体在挑战开关两种状态下能扛几下。
 
 ## 能做什么
 
